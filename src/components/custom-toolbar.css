@@ -1,0 +1,57 @@
+/**
+ * Custom Toolbar Button Styles
+ */
+
+/* Extract Text Button */
+.PSPDFKit-Toolbar-Button.extract-text-button {
+  background-color: #4CAF50;
+  color: white;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.PSPDFKit-Toolbar-Button.extract-text-button:hover {
+  background-color: #45a049;
+}
+
+.PSPDFKit-Toolbar-Button.extract-text-button svg {
+  fill: white;
+  stroke: white;
+}
+
+/* Highlight from JSON Button */
+.PSPDFKit-Toolbar-Button.highlight-json-button {
+  background-color: #FF9800;
+  color: white;
+  border-radius: 4px;
+  transition: background-color 0.2s ease;
+}
+
+.PSPDFKit-Toolbar-Button.highlight-json-button:hover {
+  background-color: #F57C00;
+}
+
+.PSPDFKit-Toolbar-Button.highlight-json-button svg {
+  fill: white;
+  stroke: white;
+}
+
+/* Common styles for custom buttons */
+.PSPDFKit-Toolbar-Button.extract-text-button,
+.PSPDFKit-Toolbar-Button.highlight-json-button {
+  margin: 0 4px;
+  padding: 8px;
+  min-width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+
+.PSPDFKit-Toolbar-Button.extract-text-button:active,
+.PSPDFKit-Toolbar-Button.highlight-json-button:active {
+  transform: scale(0.95);
+}
